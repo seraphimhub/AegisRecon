@@ -1,0 +1,6 @@
+concurrency: 25
+rate_limit_per_second: 5.0
+timeout_seconds: 10.0
+retries: 2
+max_depth: 3
+max_pages: 500

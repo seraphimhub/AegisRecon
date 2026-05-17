@@ -1,0 +1,34 @@
+{
+  "target": "example.com",
+  "started_at": "2026-05-17T00:00:00Z",
+  "completed_at": "2026-05-17T00:00:03Z",
+  "assets": [
+    {
+      "value": "example.com",
+      "asset_type": "domain",
+      "source": "target",
+      "confidence": 1.0,
+      "in_scope": true,
+      "metadata": {
+        "resolved": true
+      },
+      "dns_records": [
+        {
+          "record_type": "A",
+          "value": "93.184.216.34",
+          "ttl": null
+        }
+      ],
+      "discovered_at": "2026-05-17T00:00:00Z"
+    }
+  ],
+  "web_assets": [],
+  "pages": [],
+  "findings": [],
+  "statistics": {
+    "asset_count": 1,
+    "web_asset_count": 0,
+    "page_count": 0,
+    "finding_count": 0
+  }
+}

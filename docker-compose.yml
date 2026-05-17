@@ -1,0 +1,27 @@
+services:
+  aegis:
+    build: .
+    image: aegisrecon:latest
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./aegis:/app/aegis:ro
+    environment:
+      AEGIS_SAFE_MODE: "true"
+      AEGIS_RATE_LIMIT: "2"
+    command: ["--help"]
+
+  postgres:
+    image: postgres:16-alpine
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_USER: aegis
+      POSTGRES_PASSWORD: aegis
+      POSTGRES_DB: aegis
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    profiles: ["redis"]
+    ports:
+      - "6379:6379"

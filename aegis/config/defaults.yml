@@ -1,0 +1,18 @@
+safe_mode: true
+respect_robots_txt: true
+concurrency: 10
+rate_limit_per_second: 2.0
+timeout_seconds: 15.0
+retries: 2
+user_agent: "AegisRecon/0.1 authorized-security-research"
+headers: {}
+proxies: {}
+database_url: "sqlite+aiosqlite:///aegisrecon.db"
+output_dir: "artifacts"
+max_depth: 2
+max_pages: 200
+include_patterns: []
+exclude_patterns:
+  - "logout"
+  - "delete"
+  - "remove"
